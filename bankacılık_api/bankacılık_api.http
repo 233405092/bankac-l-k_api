@@ -1,0 +1,6 @@
+@bankacılık_api_HostAddress = http://localhost:5053
+
+GET {{bankacılık_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
